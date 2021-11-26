@@ -1,3 +1,11 @@
+# Player
+
+Obviously you need a player. Perform the following to avoid unexpected bot errors and have nicer experience:
+* `Ijungti/Isjungti leidima siulyti mainus` - disabled (**this is a MUST**)
+* `Pranesimas apie barono atvykima` - disabled
+* `Pranesimas apie feja` - disabled
+* `Grafiniu ikonu ir paveiksleliu rodymas` - disabled
+
 # Telegram
 
 Create Telegram bot using [BotFather](https://core.telegram.org/bots). It will provide you with `api_key`. Now you need a `chat_id`, which is representation of either a group chat (if bot is added to a group chat) or your own personal chat with bot. Send a message in a chat with bot that starts with `/`, e.g. `/hi`.
