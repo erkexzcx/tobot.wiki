@@ -101,6 +101,8 @@ players:
     activities_dir: ./activities/mycustom
 ```
 
+Note that 20-30 players at once impacts server performance, so don't abuse.
+
 # Activities
 
 Activity is a single folder that contains special `yaml` files that describe what routines should player (bot) to perform.
@@ -115,7 +117,7 @@ Basically it works like this:
 2. When bot completes the YAML file, it will execute the second one. Once it completes the last YAML file, it will start over again from the first one.
 3. Each `_module` task inside the YAML file has 2 types of endings:
     * Successfully completed. Bot will repeat the same task again.
-    * Unsuccessfully completed (e.g. inventory full). After such ending bot moves to the next task.
+    * Unsuccessfully completed (e.g. inventory full). After such ending bot moves to the next task. Note that "unsuccessfully completed" does not mean player banned, no required tool or level is too low. In such case you will get an error and a message via Telegram bot.
 
 To show an example, create directory `myactivities` and inside of it create only a single YAML file named `00_wood.yml`:
 ```yaml
