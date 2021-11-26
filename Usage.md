@@ -78,14 +78,14 @@ systemctl daemon-reload
 systemctl enable --now tobot.service
 ```
 
-You can also enable or disable it:
+You can also start, stop or restart it anytime you need:
 ```bash
 systemctl stop tobot.service
 systemctl start tobot.service
 systemctl restart tobot.service
 ```
 
-You can even use below cronjob to schedule service start in the morning and stop at the evening:
+Or you can even use below cronjob to automatically start in the morning and stop at the evening:
 ```
 # Start at 7AM, stop at 7PM
 0 7 * * * systemctl start tobot.service
