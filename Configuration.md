@@ -15,7 +15,7 @@ Now with CTRL+F find `"chat":{"id":` and the number that goes after this text is
 
 See [example file](https://github.com/erkexzcx/tobot/blob/master/config.example.yml).
 
-## telegram
+## Telegram
 
 See above on how to find below IDs/tokens:
 ```yaml
@@ -52,3 +52,37 @@ settings:
 
 ## Players
 
+These settings represents your player(s). You can have as many players as you'd like.
+
+You can use single account only:
+
+```yaml
+players:
+  - nick: mythirdaccount
+    pass: 68nSnf3WZ4EyKbTWqedhahXrPKTQy3DSUaimmLjWbSXYHGneqae9
+    activities_dir: ./activities/mycustom
+```
+
+Or you can level up multiple accounts at the same time, overriding only specific sections of default `settings` section:
+
+```yaml
+players:
+  - nick: mysuperaccount
+    pass: va6T5kr1dcDPl0YiT0Q0ZvZbPeQr5qr812qhki5V49ay4SmowqRw
+    activities_dir: ./activities/day1
+    settings:
+      randomize_wait:
+        enabled: false
+      become_offline:
+        enabled: true
+        for: 15m,30m
+  - nick: myanotheraccount
+    pass: ReP982BbrR8NZRF43GxgJC34niv8HHva4eUP7vMxVhCR3AHncbT8
+    activities_dir: ./activities/day2
+    settings:
+      become_offline:
+        enabled: false
+  - nick: mythirdaccount
+    pass: 68nSnf3WZ4EyKbTWqedhahXrPKTQy3DSUaimmLjWbSXYHGneqae9
+    activities_dir: ./activities/mycustom
+```
