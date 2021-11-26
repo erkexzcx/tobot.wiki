@@ -1,4 +1,4 @@
-# Avoid getting banned
+# Understanding the reasons
 
 You can avoid (or reduce chances) of getting banned by familiarizing yourself how moderators find out that you are using bot:
 
