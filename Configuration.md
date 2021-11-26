@@ -127,8 +127,8 @@ tasks:
 
 If you set `activities_dir: myactivities`, bot will use this activity and since it has only a single YAML file, it will use this file over and over again. Here is what will happen:
 1. Player will keep hitting `MA1` tree (Alksnis) until it cannot (no space in inventory).
-2. Player will craft L1 (Alksnio lankas) until it cannot (no more wood left in inventory).
-3. Player will sell all L1 (Alksnio lankas) in the main shop.
+2. Player will craft `L1` (Alksnio lankas) until it cannot (no more wood left in inventory).
+3. Player will sell all `L1` (Alksnio lankas) in the main shop.
 4. Since there is no other YAML file in the directory, it will start over again the same YAML file.
 
 There are few additional configuration options available:
