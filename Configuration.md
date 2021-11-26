@@ -92,3 +92,51 @@ players:
     pass: 68nSnf3WZ4EyKbTWqedhahXrPKTQy3DSUaimmLjWbSXYHGneqae9
     activities_dir: ./activities/mycustom
 ```
+
+# Activities
+
+Activity is a single folder that contains special `yaml` files that describe what routines should player (bot) to perform.
+
+Examples:
+* https://github.com/erkexzcx/tobot/tree/master/activities/day1 Advanced example (note the `reikalavimai.txt` for required items before using it).
+* https://github.com/erkexzcx/tobot/tree/master/activities/vartai A more straightforward example
+* https://github.com/erkexzcx/tobot/tree/master/activities/kartuves Dank example, don't abuse pls
+
+Basically it works like this:
+1. Program searches for files that matches `*.yml` pattern. It ignores all the files that start with `_` (e.g. `_abc.yml`) and executes them in _alphabetical order_, hence the reason of `00_` at the beginning of each file.
+2. When bot completes the YAML file, it will execute the second one. Once it completes the last YAML file, it will start over again from the first one.
+3. Each `_module` task inside the YAML file has 2 types of endings:
+    * Successfully completed. Bot will repeat the same task again.
+    * Unsuccessfully completed (e.g. inventory full). After such ending bot moves to the next task.
+
+To show an example, create directory `myactivities` and inside of it create only a single YAML file named `00_wood.yml`:
+```yaml
+name: Kirtimas, lanku gaminimas, pardavimas
+tasks:
+
+  - _module: kirtimas
+    item: MA1
+
+  - _module: gaminimas_lankai
+    item: L1
+
+  - _module: parduotuve
+    action: parduoti
+    item: L1
+```
+
+If you set `activities_dir: myactivities`, bot will use this activity and since it has only a single YAML file, it will use this file over and over again. Here is what will happen:
+1. Player will keep hitting `MA1` tree (Alksnis) until it cannot (no space in inventory).
+2. Player will craft L1 (Alksnio lankas) until it cannot (no more wood left in inventory).
+3. Player will sell all L1 (Alksnio lankas) in the main shop.
+4. Since there is no other YAML file in the directory, it will start over again the same YAML file.
+
+There are few additional configuration options available:
+1. Add `_count` parameter with a value of how many times would you like bot to successfully perform the action. For example, hit only 5 "Alksnis":
+```yaml
+  - _module: kirtimas
+    _count: 5
+    item: MA1
+```
+`_count` is applicable to all activities.
+2. What you see in `_module` is basically a separate module doing it's own thing and having it's own configuration. See [full list of modules](https://github.com/erkexzcx/tobot/tree/master/module), open each folder and you can find module-specific documentation.
