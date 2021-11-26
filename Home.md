@@ -1,1 +1,3 @@
-Please find menu on the right-hand side.
+# Getting started
+
+See [Usage](https://github.com/erkexzcx/tobot/wiki/Usage).
