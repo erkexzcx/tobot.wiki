@@ -32,7 +32,7 @@ cd tobot
 # In case you need to re-download, just pull latest code
 git pull
 
-# Build binary
+# Build/Rebuild binary
 go build -ldflags="-s -w" -o tobot ./cmd/tobot/main.go
 
 # Verify binary
