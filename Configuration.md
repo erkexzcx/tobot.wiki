@@ -131,12 +131,12 @@ If you set `activities_dir: myactivities`, bot will use this activity and since 
 3. Player will sell all `L1` (Alksnio lankas) in the main shop.
 4. Since there is no other YAML file in the directory, it will start over again the same YAML file.
 
-There are few additional configuration options available:
-1. Add `_count` parameter with a value of how many times would you like bot to successfully perform the action. For example, hit only 5 "Alksnis":
+There is additional `_count` field available which specifies of how many times would you like bot to successfully perform the action. For example, hit only 5 "Alksnis" and move to the next task:
 ```yaml
   - _module: kirtimas
     _count: 5
     item: MA1
 ```
-`_count` is applicable to all activities.
-2. What you see in `_module` is basically a separate module doing it's own thing and having it's own configuration. See [full list of modules](https://github.com/erkexzcx/tobot/tree/master/module), open each folder and you can find module-specific documentation.
+`_count` field is applicable to all activities. Note that bot might end the current task if it get's unsuccessful ending (e.g. you asked to hit 5 trees, but after hitting 2 trees it ran out of inventory space and therefore ending after 2 times only).
+
+You might wonder about `_module` field - it's basically a separate module doing it's own thing and having it's own configuration. See [full list of modules](https://github.com/erkexzcx/tobot/tree/master/module), open each folder and you can find module-specific documentation.
