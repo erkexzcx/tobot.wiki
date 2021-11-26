@@ -6,7 +6,7 @@ You can avoid (or reduce chances) of getting banned by familiarizing yourself ho
 * Moderators can see your PM, so instead of trading items or transferring, better drop to "Siukslynas" and pick from the other account. Can't confirm if moderators are unable to see such activities, but I've never got banned by using this method.
 * Moderators would ban you (without a warning) if you level up only one level at a time.
 * Moderators would ban you if you level up (all levels) for prolonged period of time. I've got ban & account deleted after non stop clicking for ~28h, even when I replied to every single moderator...
-* Your player is storing your public IP, therefore it's likely that your other (valid) accounts will be deleted/banned as well. See below on how to avoid this.
+* Your player is storing your public IP, therefore it's likely that your other (valid) accounts will be deleted/banned as well.
 * Use `randomize_wait` to avoid identical click intervals. Some moderators also check if your clicks are consistent for confirmation whether you are bot or human.
 
 # Hide public IP using reverse proxy
