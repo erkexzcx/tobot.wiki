@@ -39,5 +39,55 @@ go build -ldflags="-s -w" -o tobot ./cmd/tobot/main.go
 ./tobot -help
 ```
 
-# Configure & Start
+# Configuration
 
+See [Configuration](https://github.com/erkexzcx/tobot/wiki/Configuration) for bot and player specific configuration.
+
+# Usage
+
+The most basic example per below:
+```bash
+cd tobot
+./tobot -config config.yml
+```
+
+However, you most likelly want to autostart it on server reboot. It can be achieved by creating a SystemD service file.
+
+Create file `/etc/sytemd/system/tobot.service` as per below, replacing values to your needs:
+```
+[Unit]
+Description=tobot service
+After=network-online.target
+
+[Service]
+User=josh
+Group=josh
+WorkingDirectory=/home/josh/tobot
+ExecStart=/home/josh/tobot/tobot -config config.yml
+Restart=always
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Then start & enable it:
+
+```bash
+systemctl daemon-reload
+systemctl enable --now tobot.service
+```
+
+You can also enable or disable it:
+```bash
+systemctl stop tobot.service
+systemctl start tobot.service
+systemctl restart tobot.service
+```
+
+You can even use below cronjob to schedule service start in the morning and stop at the evening:
+```
+# Start at 7AM, stop at 7PM
+0 7 * * * systemctl start tobot.service
+0 19 * * * systemctl stop tobot.service
+```
