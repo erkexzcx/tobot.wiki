@@ -58,8 +58,14 @@ You can use single account only:
 
 ```yaml
 players:
+
+    # Nick value is taken from any URL
   - nick: mythirdaccount
+
+    # Pass value is taken from any URL
     pass: 68nSnf3WZ4EyKbTWqedhahXrPKTQy3DSUaimmLjWbSXYHGneqae9
+
+    # Path to a folder containing activities (can be relative or can be full path)
     activities_dir: ./activities/mycustom
 ```
 
