@@ -12,7 +12,7 @@ Create Telegram bot using [BotFather](https://core.telegram.org/bots). It will p
 
 Now open below link in your browser, replacing `<api_key>` with your real `api_key`:
 ```
-https://api.telegram.org/bot<token>/getUpdates
+https://api.telegram.org/bot<api_key>/getUpdates
 ```
 
 Now with CTRL+F find `"chat":{"id":` and the number that goes after this text is your `chat_id`. Yes, it can be with a minus sign as well.
