@@ -1,13 +1,31 @@
-# Understanding the reasons
+# Moderators
 
-You can avoid (or reduce chances) of getting banned by familiarizing yourself how moderators find out that you are using bot:
+You can avoid (or reduce chances) of getting banned by familiarizing yourself how moderators find out that you are using bot
 
-* The most popular way to check if you are bot is for moderator to ask you a question via PM like "Tikrinu 9999v parasyk zodi medis". Failure to reply will lead to account removal and in some cases IP ban. There is no reliable method to automate replies, however, I have some funny success stories with this. :)
-* Moderators can see your PM, so instead of trading items or transferring, better drop to "Siukslynas" and pick from the other account. Can't confirm if moderators are unable to see such activities, but I've never got banned by using this method.
+## What can moderators see
+
+* In "Topai" players list, they can see additional info (total clicks, auto clicks, manual clicks) next to player's name. E.g. `200v auto, 317v click`. Fairly easy to see who is likely using bot. Same when you click on player, near today's clicks count.
+* "Mod logs" - **list** of (a) who deleted themselves, (b) who got banned + reason and (c) who purchased mod status.
+* "Mainu logai" - **list** of all exchanges between players.
+* "Pervedimu logai" - **list** of all pinigai/kronos transfers between players.
+* Each player's:
+    * All PMs (literally, including system messages).
+    * All "Mainu logai".
+    * All "Pervedimu logai".
+* Moderators has private chat where they can discuss things like suspicions about players.
+
+## What moderators can't see
+
+* Dropped & Picked items from "Šiukšlynas". Should be effective way to transfer items between accounts.
+
+Note that there are things like "Žaidėjų daiktų turgus", "kronos" -> "Pirkti daiktu", "Žaidėjų santaupų keitykla" and all of these also have logs, but basically nobody looks into them anyway.
+
+## Other notes
+
+* Game is storing each player's IP. If you get banned, finx (owner of the game) might delete all your accounts matching your IP. I am not sure if game is storing history of IPs.
 * Moderators would ban you (without a warning) if you level up only one level at a time.
 * Moderators would ban you if you level up (all levels) for prolonged period of time. I've got ban & account deleted after non stop clicking for ~28h, even when I replied to every single moderator...
-* Your player is storing your public IP, therefore it's likely that your other (valid) accounts will be deleted/banned as well.
-* Use `randomize_wait` to avoid identical click intervals. Some moderators also check if your clicks are consistent for confirmation whether you are bot or human.
+* Some moderators even compare if click intervals are identical (by simply refreshing and checking value of time since last click) to confirm whether you are bot. `randomize_wait` was created for this reason.
 
 # Hide public IP using reverse proxy
 
