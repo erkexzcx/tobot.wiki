@@ -22,7 +22,7 @@ Note that there are things like "Žaidėjų daiktų turgus", "kronos" -> "Pirkti
 
 ## Other notes
 
-* Game is storing each player's IP. If you get banned, finx (owner of the game) might delete all your accounts matching your IP. I am not sure if game is storing history of IPs.
+* Game is storing each player's IP. If you get banned, finx (owner of the game) might delete all your accounts matching your IP. My educated guess (from practical experience) is that the game does not store history of IPs, but only the last used public IP.
 * Moderators would ban you (without a warning) if you level up only one level at a time.
 * Moderators would ban you if you level up (all levels) for prolonged period of time. I've got ban & account deleted after non stop clicking for ~28h, even when I replied to every single moderator...
 * Some moderators even compare if click intervals are identical (by simply refreshing and checking value of time since last click) to confirm whether you are bot. `randomize_wait` was created for this reason.
@@ -143,4 +143,4 @@ players:
       user_agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0
 ```
 
-Above configuration was tested with up to 30 players at the same time. Spoiler - tob.lt noticeably slows down when all of them are performing actions. :D 
+Above configuration was tested with up to 30 players at the same time.
