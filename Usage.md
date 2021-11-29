@@ -108,3 +108,5 @@ Once any of your players receives a PM, such message is forwarded to your specif
 By design, player is paused until reply from the user is received and it means that user cannot ignore bot's messages. Don't want to reply to the player? Just **reply** back with a text `/ignore` and your player will successfully unpause and continue clicking without sending any message.
 
 Don't worry, typing a mistake (e.g. `/igore`) will not be sent to a player as anything that starts with `/` will be ignored. :)
+
+**Tip**: **I highly suggest** you to change bot chat's notification tone in Telegram app (it's possible to do in official & latest Telegram Android application), so you know that such notifications couldn't be ignored.
