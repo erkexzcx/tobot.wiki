@@ -45,13 +45,17 @@ See [Configuration](https://github.com/erkexzcx/tobot/wiki/Configuration) for bo
 
 # Usage
 
+## Simple start
+
 The most basic example per below:
 ```bash
 cd tobot
 ./tobot -config config.yml
 ```
 
-However, you most likelly want to autostart it on server reboot. It can be achieved by creating a SystemD service file.
+## Start as service
+
+Most likely you want to start it as a service, so it additionally starts on server reboot. It can be achieved by creating a SystemD service file.
 
 Create file `/etc/sytemd/system/tobot.service` as per below, replacing values to your needs:
 ```
@@ -91,3 +95,16 @@ Or you can even use below cronjob to automatically start in the morning and stop
 0 7 * * * systemctl start tobot.service
 0 19 * * * systemctl stop tobot.service
 ```
+
+## Telegram
+
+Telegram bot has the following purposes:
+* Forward PM messages from other players to you via Telegram.
+* Forward message replies from Telegram back to the players.
+* Send you an errors (e.g. player banned).
+
+Once any of your players receives a PM, such message is forwarded to your specified Telegram Chat (ID) via Telegram bot. Reply back to the player by replying to specific message. **IMPORTANT** - You need to **reply** to the bot's message (by swiping bot's message to the left so it allows you to **reply**) rather than simply sending a message to the bot.
+
+By design, player is paused until reply from the user is received and it means that user cannot ignore bot's messages. Don't want to reply to the player? Just **reply** back with a text `/ignore` and your player will successfully unpause and continue clicking without sending any message.
+
+Don't worry, typing a mistake (e.g. `/igore`) will not be sent to a player as anything that starts with `/` will be ignored. :)
