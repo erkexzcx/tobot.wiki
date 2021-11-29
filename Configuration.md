@@ -17,7 +17,7 @@ https://api.telegram.org/bot<api_key>/getUpdates
 
 Now with CTRL+F find `"chat":{"id":` and the number that goes after this text is your `chat_id`. Yes, it can be with a minus sign as well.
 
-**Tip**: **I highly suggest** you to change bot chat's notification tone in Telegram app (it's possible to do in official & latest Telegram Android application), so you know that such notifications couldn't be ignored.
+More about Telegram is in [Usage page](https://github.com/erkexzcx/tobot/wiki/Usage#telegram).
 
 # Configuration file
 
