@@ -12,7 +12,7 @@ You can avoid (or reduce chances) of getting banned by familiarizing yourself ho
     * All PMs (literally, including system messages).
     * All "Mainu logai".
     * All "Pervedimu logai".
-* Moderators has private chat where they can discuss things like suspicions about players.
+* Moderators have private chat where they can discuss things like suspicions about players.
 
 ## What moderators can't see
 
