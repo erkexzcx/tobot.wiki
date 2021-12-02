@@ -43,7 +43,7 @@ go build -ldflags="-s -w" -o tobot ./cmd/tobot/main.go
 
 See [Configuration](https://github.com/erkexzcx/tobot/wiki/Configuration) for bot and player specific configuration.
 
-# Usage
+# Starting
 
 ## Simple start
 
@@ -96,7 +96,7 @@ Or you can even use below cronjob to automatically start in the morning and stop
 0 19 * * * systemctl stop tobot.service
 ```
 
-## Telegram
+# Telegram
 
 Telegram bot has the following purposes:
 * Forward PM messages from other players to you via Telegram.
