@@ -12,3 +12,8 @@ This is what moderators see before banning players:
 [*] Uz GM naudojima: 1800 min
 [*] Kitais atvejais sprendziate jus. Tik nepersistenkite...
 ```
+
+# Most profitable skill
+
+It's `Medkirtyste`. Once you reach Medkirtyske level 5000000, you can chop `Eukaliptas` tree which converts to $500000 per click. Nothing else is that profitable.
+
