@@ -1,0 +1,14 @@
+# Ban laiko trukme
+
+Stai ka mato moderatoriai pries duodant ban:
+
+```
+[*] Uz tiesiogine reklama, kokiu nors zaidimo klaidu naudojimasi, uz apsimetinejima administracija: 9999 min
+[*] Uz netiesiogine reklama, pvz.: jei vienas zaidejas paklausia kazkokio adreso, o kitas zaidejas jam VIENAM per PM paraso ta adresa: 600 min
+[*] Uz varyma ant zaidimo ir zaideju: 180-600 min
+[*] Uz rasyma forume ne i tema ar temos kurima vienam asmeniui: 300 min
+[*] Uz pasaliniu dalyku pardavinejima ir uz prasyma siusti sms: 1200 min
+[*] Uz nicku pardavinejima, pirkima, mainus, uz kronu mainus tarp pasauliu, kronu skolinima, skolinimasi ir pan: 3000 min
+[*] Uz GM naudojima: 1800 min
+[*] Kitais atvejais sprendziate jus. Tik nepersistenkite...
+```
