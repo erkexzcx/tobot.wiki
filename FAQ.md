@@ -1,6 +1,6 @@
-# Ban laiko trukme
+# Ban duration
 
-Stai ka mato moderatoriai pries duodant ban:
+This is what moderators see before banning players:
 
 ```
 [*] Uz tiesiogine reklama, kokiu nors zaidimo klaidu naudojimasi, uz apsimetinejima administracija: 9999 min
