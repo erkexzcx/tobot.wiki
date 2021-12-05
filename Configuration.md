@@ -1,7 +1,10 @@
 # Player
 
-Obviously you need a player. Perform the following to avoid unexpected bot errors and have nicer experience:
-* `Ijungti/Isjungti leidima siulyti mainus` - disabled (**this is a MUST**)
+Obviously you need a player. In menu, you **must** adjust the following settings:
+* `Ijungti/Isjungti leidima siulyti mainus` - disabled
+* `Greitasis meniu` - ensure there is `Antiflood laikrodukas` enabled.
+
+Other recommendations to have better overall experience:
 * `Pranesimas apie barono atvykima` - disabled
 * `Pranesimas apie feja` - disabled
 * `Grafiniu ikonu ir paveiksleliu rodymas` - disabled
