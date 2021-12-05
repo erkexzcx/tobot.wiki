@@ -17,3 +17,8 @@ This is what moderators see before banning players:
 
 It's `Medkirtyste`. Once you reach Medkirtyske level 5000000, you can chop `Eukaliptas` tree which converts to $500000 per click (1 krona per 54 sec if 1 click takes 3 seconds). Nothing else is that profitable.
 
+# Ratio of required other levels
+
+It's `20:1`.
+
+In order to chop `Eukaliptas` tree (medkirtyste level 5 000 000 required), all your other levels need to be at least 250 000.
