@@ -149,6 +149,6 @@ There is additional `_count` field available which specifies of how many times w
     _count: 5
     item: MA1
 ```
-`_count` field is applicable to all activities. Note that bot might end the current task if it get's unsuccessful ending (e.g. you asked to hit 5 trees, but after hitting 2 trees it ran out of inventory space and therefore ending after 2 times only).
+`_count` field is applicable to all activities. Note that bot might end the current task if it gets "unsuccessful ending" (e.g. you asked to hit 5 trees, but after hitting 2 trees it ran out of inventory space and therefore ending after 2 times only).
 
 You might wonder about `_module` field - it's basically a separate module doing it's own thing and having it's own configuration. See [full list of modules](https://github.com/erkexzcx/tobot/tree/master/module), open each folder and you can find module-specific documentation.
