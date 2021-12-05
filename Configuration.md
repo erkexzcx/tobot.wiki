@@ -108,19 +108,18 @@ Note that 20-30 players at once impacts server performance, so don't abuse.
 
 # Activities
 
-Activity is a single folder that contains special `yaml` files that describe what routines should player (bot) to perform.
+Activity is a single folder that contains special YAML files that describe what routines should player (bot) to perform.
 
 Examples:
 * https://github.com/erkexzcx/tobot/tree/master/activities/day1 Advanced example (note the `reikalavimai.txt` for required items before using it).
 * https://github.com/erkexzcx/tobot/tree/master/activities/vartai A more straightforward example
-* https://github.com/erkexzcx/tobot/tree/master/activities/kartuves Dank example, don't abuse pls
 
 Basically it works like this:
 1. Program searches for files that matches `*.yml` pattern. It ignores all the files that start with `_` (e.g. `_abc.yml`) and executes them in _alphabetical order_, hence the reason of `00_` at the beginning of each file.
 2. When bot completes the YAML file, it will execute the second one. Once it completes the last YAML file, it will start over again from the first one.
 3. Each `_module` task inside the YAML file has 2 types of endings:
-    * Successfully completed. Bot will repeat the same task again.
-    * Unsuccessfully completed (e.g. inventory full). After such ending bot moves to the next task. Note that "unsuccessfully completed" does not mean player banned, no required tool or level is too low. In such case you will get an error and a message via Telegram bot.
+    * _Successfully completed_. There were no issues with the action bot just performed and therefore it can do it again.
+    * _Unsuccessfully completed_. Example would be "inventory full" - there were no issues, but bot cannot continue anymore, therefore jumping to another task. Note that "unsuccessfully completed" does not mean player banned, no required tool or level is too low. In such case you will get a program error and a message via Telegram bot.
 
 To show an example, create directory `myactivities` and inside of it create only a single YAML file named `00_wood.yml`:
 ```yaml
