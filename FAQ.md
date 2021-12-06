@@ -13,6 +13,10 @@ This is what moderators see before banning players:
 [*] Kitais atvejais sprendziate jus. Tik nepersistenkite...
 ```
 
+# Can you read other mod messages while being a mod?
+
+Yes, you can, but messages sent to finx are hidden, aka `» @finx: *** Zinute nerodoma ***`.
+
 # Most profitable skill
 
 It's `Medkirtyste`. Once you reach Medkirtyske level 5000000, you can chop `Eukaliptas` tree which converts to $500000 per click (1 krona per 54 sec if 1 click takes 3 seconds). Nothing else is that profitable.
