@@ -143,6 +143,4 @@ players:
       user_agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0
 ```
 
-Above configuration was battle-tested with 30 players at once. Only the players that were created & accessed by reverse-proxy only were deleted in a matter of weeks (maybe admin noticed the influx of 30 new users?), but not the valid/main accounts, which were accessed directly (by using [tob.lt](http://tob.lt/)).
-
-Only accounts that were created and accessed only by using http endpoint via reverse proxy were removed
+Above configuration was battle-tested with 30 players at once. Only the players that were created & accessed by reverse-proxy were deleted in a matter of weeks (maybe admin noticed the influx of 30 new users?), but not the valid/main accounts, which were accessed directly (by using [tob.lt](http://tob.lt/)).
