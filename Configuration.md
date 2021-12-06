@@ -104,7 +104,7 @@ players:
     activities_dir: ./activities/mycustom
 ```
 
-Note that 20-30 players at once impacts server performance, so don't abuse.
+Note that 20-30 players at once impacts tob.lt server's performance, so don't abuse.
 
 # Activities
 
