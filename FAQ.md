@@ -13,9 +13,18 @@ This is what moderators see before banning players:
 [*] Kitais atvejais sprendziate jus. Tik nepersistenkite...
 ```
 
+# How does anti-advertisement work?
+
+If you send a message like `Nemokamas autokelejas: github erkexzcx/tobot` it will:
+* Automatically bans you
+* Sends PM to all of the moderators, stating your message and a button to unban you.
+* Moderators either unban you or leave you banned.
+
+What worked for me: `botas github erkexzcx/tobot` (probably no `nemokamas` keyword?).
+
 # Can you read other mod messages while being a mod?
 
-Yes, you can, but messages sent to finx are hidden, aka `» @finx: *** Zinute nerodoma ***`.
+Yes, you can, even other moderators, but messages sent to finx are hidden, aka `» @finx: *** Zinute nerodoma ***`.
 
 # Most profitable skill
 
