@@ -1,3 +1,11 @@
+# General recommendations
+
+Below are my tips on how to avoid ban _in the long term_:
+* Do not do more than ~3000, or even ~2000 clicks a day. Use combination of `randomize_wait`, `become_offline` and cronjob (e.g. start tobot service at 8AM and stop at 6PM). This avoids suspicions from the moderators. Anything above 3000 will not matter to them because all other players only achieve this amount of clicks using "automatiniai veiksmai".
+* If you got checked more than twice, reduce amount of clicks you do per day. E.g. from 3000 to 2500 by tuning `randomize_wait` and `become_offline` values.
+* Do not use reverse-proxy & "worker accounts" to supply your main account(s) because everything is logged, except "Siukslynas", which makes it super inefficient.
+* At the beginning make sure you level up all skills at the same time. Once you got about 10 000 at each skill, feel free to focus on a single level as nobody seem to care afterwards.
+
 # Moderators
 
 You can avoid (or reduce chances) of getting banned by familiarizing yourself how moderators find out that you are using bot
