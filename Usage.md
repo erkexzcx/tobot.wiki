@@ -15,7 +15,7 @@ go version go1.17.1 linux/amd64
 ## Other packages
 
 Install below packages:
-* Ubuntu/Debian: `apt install tesseract-ocr tesseract-ocr-lit libtesseract-dev gcc g++ git`
+* Ubuntu/Debian: `apt install tesseract-ocr tesseract-ocr-lit libtesseract-dev gcc g++ git libleptonica-dev`
 * Fedora/RHEL: `dnf install tesseract tesseract-langpack-lit tesseract-devel gcc g++ git`
 
 # Build
