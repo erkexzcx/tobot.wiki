@@ -3,9 +3,11 @@
 One can avoid getting your valid accounts from being banned, deleted or IP banned. For this to work you will need 2 (Linux) servers each with it's own public IP. I can recommend Linode provider and 2 "shared CPU" cheapest instances.
 
 The architecture is like this:
-* Primary server will host `tobot` instance and communicate with (a) tob.lt server and (b) secondary server.
-* Secondary server will forward traffic from your primary server to tob.lt. Point is - tob.lt server will always see your secondary server's IP but not your internet's or primary server's IP.
-* Some worker accounts will be created, accessed and managed **only** using secondary server. And I mean you will access your worker accounts only using URL like this `http://123-123-123-123.ip.linodeusercontent.com/zaisti.php?id=&nick=asdf&pass=asdf` instead of this `http://tob.lt/zaisti.php?id=&nick=asdf&pass=asdf`.
+* Primary server will host `tobot` instance.
+* Secondary server would only host a reverse-proxy application, which forwards your requests to tob.lt (therefore hiding your IPs and exposing only your secondary server's IP address).
+* Primary server communicates with tob.lt server directly for your _primary_ accounts.
+* Primary server communicates with secondary server for your _secondary_ accounts.
+* Some worker accounts will be created, accessed and managed **only** using secondary server's address. And I mean you will access your worker accounts only using URL like this `http://<secondary_server_ip>/zaisti.php?id=&nick=asdf&pass=asdf` instead of `http://tob.lt/zaisti.php?id=&nick=asdf&pass=asdf`.
 
 On your secondary server, install `nginx` and add/replace below configuration part in `/etc/nginx/nginx.conf`:
 ```
@@ -98,19 +100,19 @@ players:
     pass: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
     activities_dir: ./activities/day1
     settings:
-      root_address: http://123-123-123-123.ip.linodeusercontent.com
+      root_address: http://<secondary_server_ip>
       user_agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0
   - nick: worker2
     pass: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
     activities_dir: ./activities/day1
     settings:
-      root_address: http://123-123-123-123.ip.linodeusercontent.com
+      root_address: http://<secondary_server_ip>
       user_agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0
   - nick: worker3
     pass: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
     activities_dir: ./activities/day1
     settings:
-      root_address: http://123-123-123-123.ip.linodeusercontent.com
+      root_address: http://<secondary_server_ip>
       user_agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0
 ```
 
